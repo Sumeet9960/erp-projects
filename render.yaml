@@ -1,0 +1,24 @@
+# One-click deploy of all three apps on Render (render.com): New > Blueprint > pick this repository.
+# SQLite data is recreated from sample data whenever the app restarts, which is fine for a demo.
+services:
+  - type: web
+    name: erp-inventory-procurement
+    runtime: python
+    rootDir: inventory_procurement
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    plan: free
+  - type: web
+    name: erp-sales-dashboard
+    runtime: python
+    rootDir: production_sales_dashboard
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    plan: free
+  - type: web
+    name: erp-maintenance-tracker
+    runtime: python
+    rootDir: maintenance_tracker
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    plan: free
