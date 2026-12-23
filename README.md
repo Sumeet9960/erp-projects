@@ -56,8 +56,3 @@ Honest note about the forecast: on this data the trend model is about as accurat
 - Reliability KPIs per machine: MTBF, MTTR and availability = MTBF / (MTBF + MTTR).
 - Risk ranking: criticality x (recent breakdowns + overdue tasks + open breakdown) with a plain-English "why", so the planner knows which machine to service first.
 
-
-## Deploy (free demo links)
-`render.yaml` describes all three apps. On render.com choose New > Blueprint, connect this repository and deploy.
-Each app gets its own address. Free services may sleep when unused and take about a minute to wake up, and the sample data resets on restart.
-Locally you can test the production server with `gunicorn app:app` inside a project folder.
