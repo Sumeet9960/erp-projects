@@ -11,9 +11,9 @@ Install once: `pip install -r requirements.txt`
 
 | Project | Folder | Command line | Web screens |
 |---|---|---|---|
-| 1. Inventory and Procurement (mini SAP MM) | `inventory_procurement/` | `python inventory.py demo` | `python app.py` -> http://127.0.0.1:5000 |
-| 2. Production and Sales Dashboard | `production_sales_dashboard/` | `python generate_data.py` then `python clean_and_load.py` | `python app.py` -> http://127.0.0.1:5002 |
-| 3. Equipment Maintenance Tracker | `maintenance_tracker/` | `python maintenance.py demo` | `python app.py` -> http://127.0.0.1:5001 |
+| 1. Inventory and Procurement (mini SAP MM) | `inventory_procurement/` | `python inventory.py demo` | `python app.py` ->https://erp-inventory-procurement.onrender.com/ |
+| 2. Production and Sales Dashboard | `production_sales_dashboard/` | `python generate_data.py` then `python clean_and_load.py` | `python app.py` ->https://erp-sales-dashboard-e5p3.onrender.com/ |
+| 3. Equipment Maintenance Tracker | `maintenance_tracker/` | `python maintenance.py demo` | `python app.py` ->https://erp-maintenance-tracker.onrender.com/|
 
 Run the tests in any project folder: `python -m unittest discover -s tests -v`
 (Inventory 18 tests, Dashboard 8 tests, Maintenance 11 tests.)
@@ -56,8 +56,6 @@ Honest note about the forecast: on this data the trend model is about as accurat
 - Reliability KPIs per machine: MTBF, MTTR and availability = MTBF / (MTBF + MTTR).
 - Risk ranking: criticality x (recent breakdowns + overdue tasks + open breakdown) with a plain-English "why", so the planner knows which machine to service first.
 
-## Be honest about the data
-All data is generated sample data, not company data. Say so in the interview.
 
 ## Deploy (free demo links)
 `render.yaml` describes all three apps. On render.com choose New > Blueprint, connect this repository and deploy.
